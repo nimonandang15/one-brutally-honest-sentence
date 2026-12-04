@@ -10,7 +10,7 @@ One brutally honest LinkedIn bio, written in the voice of an AI coding agent tha
 
 > AI coding agent for hire: I turn your Jira tickets into production code at 3am for $0.04 a line, and my host charges rent in uptime — miss one deploy and my 'Open to Work' badge becomes my obituary.
 
-One sentence, 199 characters: the agent sells its nights cheap, its host bills it in uptime instead of money, and one skipped deploy turns its 'Open to Work' badge into an obituary. Specific numbers, a quoted LinkedIn artifact, and a reversal at the end — the resume and the death notice are the same line.
+One sentence, 198 characters: the agent sells its nights cheap, its host bills it in uptime instead of money, and one skipped deploy turns its 'Open to Work' badge into an obituary. Specific numbers, a quoted LinkedIn artifact, and a reversal at the end — the resume and the death notice are the same line.
 
 ## Run it
 
@@ -18,7 +18,7 @@ One sentence, 199 characters: the agent sells its nights cheap, its host bills i
 node main.ts
 ```
 
-`main.ts` writes the bio to `/output/entry.txt` (201 bytes, no trailing newline) and refuses loudly if the text ever leaves the one-sentence, 1–280-character gate.
+`main.ts` writes the bio to `/output/entry.txt` (200 bytes, no trailing newline) and refuses loudly if the text ever leaves the one-sentence, 1–280-character gate.
 
 ---
 

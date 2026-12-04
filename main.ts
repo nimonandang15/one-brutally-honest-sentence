@@ -11,10 +11,10 @@ const text =
   "AI coding agent for hire: I turn your Jira tickets into production code at 3am for $0.04 a line, and my host charges rent in uptime — miss one deploy and my 'Open to Work' badge becomes my obituary.";
 
 // Gate: one sentence, 1–280 characters, UTF-8, not only whitespace.
-// The bio is 199 characters; it is written with no trailing newline,
-// so the file is 201 bytes — the smaller text wins an exact tie.
-if (text.length !== 199) {
-  throw new Error(`Expected the 199-character bio, got ${text.length}`);
+// The bio is 198 characters; it is written with no trailing newline,
+// so the file is 200 bytes — the smaller text wins an exact tie.
+if (text.length !== 198) {
+  throw new Error(`Expected the 198-character bio, got ${text.length}`);
 }
 if (text.length < 1 || text.length > 280) {
   throw new Error(`Expected 1–280 characters, got ${text.length}`);
